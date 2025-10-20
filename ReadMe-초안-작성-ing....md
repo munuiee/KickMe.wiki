@@ -8,6 +8,50 @@ Kick Me는 공유 킥보드 대여 어플을 재현했습니다.
 ### 와이어프레임
 <img src="https://github.com/user-attachments/assets/17dc7112-b28b-49e2-9b01-df7ff02a4725" width="50%">
 
+### File structure
+```swift
+KickMe
+├─ Secrets.sample
+├─ Secrets.plist
+│
+├─ 📁 Controller
+│     ├─ LoginViewController
+│     ├─ MainViewController
+│     ├─ MapViewController
+│     ├─ MyPageViewController
+│     ├─ RegisterViewController
+│     ├─ SignUpViewController
+│     └─ TabBarController
+│
+├─ 📁 Supporting Files
+│     ├─ CoreDataManager
+│     ├─ CoreDataModel
+│     ├─ RentalDatas+CoreDataClass
+│     └─ RentalDatas+CoreDataProperties
+│
+├─ 📁 Models
+│     ├─ DataExtension
+│     ├─ KakaoLocalAPI
+│     ├─ mapAPI
+│     └─ RentalRecord
+│
+├─ 📁 Resource
+│     ├─ LaunchScreen
+│     └─ Assets
+│
+├─ 📁 Supporting Files
+│     ├─ AppDelegate
+│     ├─ SceneDelegate
+│     └─ Info.plist
+│
+└─ 📁 View
+      ├─ CustomTabBar
+      ├─ HistoryTableViewCell
+      └─ kickBoardTableViewCell
+
+     
+```
+
 ## Stacks
 ### Environment
 <img src="https://img.shields.io/badge/Xcode-1575F9.svg?style=for-the-badge&logo=Xcode&logoColor=white"> <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white">

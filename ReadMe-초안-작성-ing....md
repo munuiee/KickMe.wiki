@@ -3,7 +3,7 @@
 
 ## 프로젝트 소개
 Kick Me는 공유 킥보드 대여 어플을 재현했습니다.
-<img width="1388" height="554" alt="스크린샷 2025-10-20 20 01 30" src="https://github.com/user-attachments/assets/1924c6fc-1e89-40e4-8e51-4834c1c02f85" />
+<img src="https://github.com/user-attachments/assets/1924c6fc-1e89-40e4-8e51-4834c1c02f85" >
 
 ### 와이어프레임
 <img src="https://github.com/user-attachments/assets/17dc7112-b28b-49e2-9b01-df7ff02a4725" width="50%">
